@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bài tập số nguyên tố </title>
+    <style>
+        table { border-collapse: collapse; text-align: center; width: 600px; }
+        td { padding: 10px; font-weight: bold; border: 1px solid #ccc; transition: 0.3s; }
+
+
+        .chan { background-color: #e3f2fd; color: #1565c0; }
+        .le { background-color: #ffebee; color: #c62828; }
+
+        td:hover {
+            transform: scale(1.1);
+            cursor: pointer;
+            z-index: 1;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+
+        .chan:hover {
+            background-color: #2196f3 !important;
+            color: white !important;
+        }
+
+
+        .le:hover {
+            background-color: #f44336 !important;
+            color: white !important;
+        }
+    </style>
+
+</head>
+<body>
+<h2>Tính số nguyên tố ! </h2>
+<label>Enter a number:</label>
+<input id="input" type="number">
+<button onclick="SubmitEvent()">Submit</button>
+<p id="result"></p>
+<script src="Songto.js"></script>
+
+</body>
+</html>
